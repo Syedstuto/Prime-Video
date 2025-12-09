@@ -1,0 +1,22 @@
+/* container */
+.slider-container {
+  width: 92%;
+  margin: 0 auto;
+}
+
+.arrow-text {
+  font-size: 0;
+  line-height: 0;
+}
+
+.slick-prev {
+  left: -25px; /* Reduced from -30px for better visibility */
+}
+.slick-next {
+  right: -25px; /* Reduced from -30px */
+}
+
+.slick-prev svg,
+.slick-next svg {
+  fill: #fff !important; /* Override icon color */
+}
